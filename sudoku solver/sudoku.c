@@ -49,10 +49,8 @@ for(int i=0 ; i <= 9; i++) {
         }
         puzzle[row][col] = 0;
     }
+}  
     return 0;
-}
-
-    
 }
 
 int valid_move(int puzzle[9][9],int row, int col ,int val){
